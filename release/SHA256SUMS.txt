@@ -1,0 +1,2 @@
+d9472ebe4c672cc02fc777c4c77b198fdc5108755c43971f4e8c9c1a26875821  shici-reader-v1.1.0.apk
+90df5b32b4e5fdcd29d10406b95bc2a4daf8033db5af997b3779cb9b452a6003  shici-reader-web-v1.1.0.zip

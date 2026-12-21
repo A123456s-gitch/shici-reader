@@ -1,0 +1,47 @@
+name: Feature request
+description: Suggest an improvement or new capability
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea. Shici Reader is intentionally local-first and
+        focused on reading, listening and vocabulary. Please describe the problem
+        before proposing a specific implementation.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight checks
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe your reading/listening workflow and what is currently missing or awkward.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How might it work in the app? Screenshots or sketches are welcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional existing apps, workarounds, or simpler approaches.
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Platform, language, device, or anything else that helps evaluate the idea.

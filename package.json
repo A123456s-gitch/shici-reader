@@ -1,0 +1,65 @@
+{
+  "name": "shici-reader",
+  "private": true,
+  "version": "1.1.0",
+  "description": "拾词 · 英语文章点读、整句精听与翻译",
+  "license": "MIT",
+  "author": "Shici Reader contributors",
+  "keywords": [
+    "english-learning",
+    "reader",
+    "pwa",
+    "android",
+    "capacitor",
+    "tts",
+    "pdf",
+    "docx"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/A123456s-gitch/shici-reader.git"
+  },
+  "homepage": "https://github.com/A123456s-gitch/shici-reader#readme",
+  "bugs": {
+    "url": "https://github.com/A123456s-gitch/shici-reader/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build && node scripts/build-sw.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run",
+    "smoke": "node scripts/smoke.mjs",
+    "notices": "node scripts/generate-notices.mjs",
+    "icons": "node scripts/generate-icons.mjs",
+    "android:assets": "node scripts/generate-android-assets.mjs",
+    "cap:sync": "npm run build && cap sync android",
+    "apk:debug": "npm run cap:sync && node scripts/build-android.mjs debug",
+    "apk:release": "npm run cap:sync && node scripts/build-android.mjs release"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^9.0.0",
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@fontsource/lora": "^5.3.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.94.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
